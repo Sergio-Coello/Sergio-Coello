@@ -1,53 +1,72 @@
-<h1 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"> I'm Sergio Coello</h1>
+<h1 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px" alt="developer"> I'm Sergio Coello</h1>
 
-<img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
-
-## 📌 About Me
-- 💡 <em><em>✏️ A sentence about you and what you do.</em></em>
-
-## 📊 GitHub Stats & Trophies
 <p align="center">
-  <!-- <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=sergio-coello"><img src="https://www.gitskins.com/api/section/stats?username=sergio-coello&theme=github-dark&mode=dark" alt="sergio-coello's GitHub Stats" width="49%" /></a> -->
-  <img src="https://streak-stats.demolab.com/?user=sergio-coello&theme=nightowl&hide_border=true&cache_seconds=86400" alt="sergio-coello's GitHub Streak"  />
+  <img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Retro developer banner" width="100%" />
 </p>
 
-<!-- <p align="center">
-  <img src="https://www.gitskins.com/api/section/stack?username=sergio-coello&theme=github-dark&mode=dark" alt="Top Languages" />
-</p> -->
+## Currently studying
+
+> Data Science and Artificial Intelligence student at Universidad Politécnica de Madrid (UPM).
+
+## Projects in progress
+
+<table width="100%" cellpadding="16" cellspacing="0" border="1" bordercolor="#1F6D3E">
+  <tr><td bgcolor="#102719">
+    <details>
+      <summary><strong><a href="https://github.com/Sergio-Coello/Redes_neuronales">Redes_neuronales</a></strong> &nbsp; <code>MATLAB</code></summary>
+      <blockquote><p><em>A neural network that recognizes handwritten digits from 0 to 9.</em></p></blockquote>
+    </details>
+  </td></tr>
+</table>
+
+<table width="100%" cellpadding="16" cellspacing="0" border="1" bordercolor="#1F6D3E">
+  <tr><td bgcolor="#102719">
+    <details>
+      <summary><strong><a href="https://github.com/Sergio-Coello/data_scrapper_discotecas_madrid">data_scrapper_discotecas_madrid</a></strong> &nbsp; <code>Python</code></summary>
+      <blockquote><p><em>Scrapes AppLinkers nightclub listings in Madrid, then cleans and analyses the event data.</em></p></blockquote>
+    </details>
+  </td></tr>
+</table>
+
+<table width="100%" cellpadding="16" cellspacing="0" border="1" bordercolor="#1F6D3E">
+  <tr><td bgcolor="#102719">
+    <details>
+      <summary><strong><a href="https://github.com/Sergio-Coello/Monterrey_metro_A_star_alg_navigator">Monterrey_metro_A_star_alg_navigator</a></strong> &nbsp; <code>CSS</code></summary>
+      <blockquote><p><em>An interactive Metrorrey route finder using the A* search algorithm.</em></p></blockquote>
+    </details>
+  </td></tr>
+</table>
+
+<table width="100%" cellpadding="16" cellspacing="0" border="1" bordercolor="#1F6D3E">
+  <tr><td bgcolor="#102719">
+    <details>
+      <summary><strong><a href="https://github.com/Sergio-Coello/the-daily-signal">the-daily-signal</a></strong> &nbsp; <code>HTML</code></summary>
+      <blockquote><p><em>A source-grounded daily briefing on markets, crypto, AI, and world news for university students.</em></p></blockquote>
+    </details>
+  </td></tr>
+</table>
+
+<table width="100%" cellpadding="16" cellspacing="0" border="1" bordercolor="#1F6D3E">
+  <tr><td bgcolor="#102719">
+    <details>
+      <summary><strong><a href="https://github.com/Sergio-Coello/Bubble_indicator.">Bubble_indicator.</a></strong> &nbsp; <code>HTML</code></summary>
+      <blockquote><p><em>An interactive research dashboard about risks in the AI investment cycle.</em></p></blockquote>
+    </details>
+  </td></tr>
+</table>
+
+## Languages I'm using
+
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/stats?username=sergio-coello&theme=github-dark&mode=dark" alt="Sergio Coello's GitHub Trophies" />
+  <a href="https://github.com/Sergio-Coello?tab=repositories">
+    <img width="100%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sergio-Coello&amp;layout=compact&amp;langs_count=6&amp;card_width=1000&amp;custom_title=Languages%20I%27m%20using&amp;theme=dark&amp;bg_color=0B1D13&amp;title_color=39D353&amp;text_color=E6EDF3&amp;hide_border=true" alt="Most used languages and percentages across my GitHub repositories" />
+  </a>
 </p>
+
+## Progress so far
+
 <p align="center">
-  <img height="280em" src="https://www.gitskins.com/api/section/heatmap?username=sergio-coello&theme=github-dark&mode=dark" alt="sergio-coello's Activity Graph" />
+  <a href="https://github.com/Sergio-Coello">
+    <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Sergio-Coello&amp;name=Progress%20so%20far&amp;theme=github_dark&amp;bg_color=0B1D13&amp;title_color=39D353&amp;text_color=E6EDF3&amp;chart_color=39D353&amp;border_color=1F6D3E" alt="GitHub contributions, public repositories and yearly activity" />
+  </a>
 </p>
-
-## 🛠️ Languages & Tools
-
-> ## Programming Languages
-<p align="center">  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" width="48" height="48" style="margin: 4px;" /> </p>
-
-> ## Frontend
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" width="48" height="48" style="margin: 4px;" /> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="Next.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML5" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="Tailwind CSS" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain.svg" alt="Bootstrap" width="48" height="48" style="margin: 4px;" /></p>
-
-> ## Backend
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="Node.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg" alt="Express.js" width="48" height="48" style="margin: 4px;" /></p>
-
-> ## Database
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="MySQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" alt="MongoDB" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original.svg" alt="Redis" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="SQLite" width="48" height="48" style="margin: 4px;" /></p>
-
-> ## DevOps & Cloud
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="Kubernetes" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/amazon_aws/amazon_aws-icon.svg" alt="AWS" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="Google Cloud" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="Azure" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="Jenkins" width="48" height="48" style="margin: 4px;" /></p>
-
-> ## Tools
-<p align="center"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/visualstudio_code/visualstudio_code-icon.svg" alt="VS Code" width="48" height="48" style="margin: 4px;" /> </p>
-
-## 🔗 Connect with Me
-<p align="center"><a href="https://www.linkedin.com/in/your-handle" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/LinkedIN.svg" alt="LinkedIN" width="40" height="40" style="margin: 0 8px;"/></a> <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=jyotirmaybiswas.workspace@gmail.com&amp;su=Connecting%20with%20Sergio%20Coello" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Gmail.svg" alt="Gmail" width="40" height="40" style="margin: 0 8px;"/></a></p>
-
-<div align="center">
-  <!---->
-</div>
-
-<p align="center"><sub>Sergio Coello</sub></p>
-
-<p align="center"><sub>Sergio Coello · <a href="https://www.gitskins.com/readme-generator?template=community-data-science-5h56">Data Science</a> template by <a href="https://www.gitskins.com/creators/Jyotirmay-ai">@Jyotirmay-ai</a> · generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=sergio-coello">GitSkins</a></sub></p>
